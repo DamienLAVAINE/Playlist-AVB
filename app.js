@@ -8,6 +8,7 @@ const tracks = [
   { name: "Marguerite/AVB", file: "audio/Margerite 07.11.mp3", duration: "6:14" },
   { name: "Maladie/AVB", file: "audio/maladit v4.3.mp3", duration: "4:55" },
   { name: "Les mecs fragiles/AVB", file: "audio/LMF v2.mp3", duration: "4:08" },
+  { name: "Alice au pays des merveilles/AVB", file: "audio/Alice au pays des merveille v1.1.mp3", duration: "3:49" },
   { name: "C'est quoi ça/AVB", file: "audio/AVB - C'est quoi ça - Mix final 30.08 v2.mp3", duration: "4:33" },
   { name: "ElectroK/AVB", file: "audio/AVB - ElectroK 06.11.mp3", duration: "04:15" },
 
