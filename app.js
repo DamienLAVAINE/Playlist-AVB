@@ -11,6 +11,7 @@ const tracks = [
   { name: "Bestiaire/AVB", file: "audio/maladit v4.3.mp3", duration: "4:55" },
   { name: "Alice au pays des merveilles/AVB", file: "audio/Alice au pays des merveille v1.1.mp3", duration: "3:49" },
   { name: "Seum/AVB", file: "audio/Seum v6.2.mp3", duration: "3:56" },
+  { name: "Elite/AVB", file: "audio/Elite 25.1.mp3", duration: "4:15" },
   { name: "C'est quoi ça/AVB", file: "audio/AVB - C'est quoi ça - Mix final 30.08 v2.mp3", duration: "4:33" },
   { name: "ElectroK/AVB", file: "audio/AVB - ElectroK 06.11.mp3", duration: "04:15" },
 
