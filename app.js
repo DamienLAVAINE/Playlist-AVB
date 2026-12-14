@@ -5,7 +5,7 @@ const tracks = [
   { name: "ALED/AVB", file: "audio/AvB - ALED 31.10.mp3", duration: "4:24" },
   { name: "Echo/AVB", file: "audio/AvB - Echo 31.10.mp3", duration: "4:20" },
   { name: "Dimanche/AVB", file: "audio/AvB - Dimanche 31.10.mp3", duration: "3:55" },
-  { name: "Marguerite/AVB", file: "audio/Marguerite M1312.1.mp3", duration: "6:47" },
+  { name: "Marguerite/AVB", file: "audio/Marguerite M1312.3.mp3", duration: "6:47" },
   { name: "Les mecs fragiles/AVB", file: "audio/lmf1312.2.mp3", duration: "4:22" },
   { name: "A Voix basse/AVB", file: "audio/AvB² 1.1.mp3", duration: "3:48" },
   { name: "Bestiaire/AVB", file: "audio/maladit v4.3.mp3", duration: "4:55" },
