@@ -11,6 +11,7 @@ const tracks = [
   { name: "Dimanche/AVB", file: "audio/AvB - Dimanche 31.10 (master).mp3", duration: "3:55" },
   { name: "Intro Marguerite/AVB", file: "audio/AVB - Intro Marguerite 2112-1 (master).mp3", duration: "1:04" },
   { name: "Marguerite/AVB", file: "audio/AVB - Marguerite M2112-1 (master).mp3", duration: "6:47" },
+  { name: "ElectroK/AVB", file: "audio/electroK 2312-1 (master).mp3", duration: "04:32" },
   { name: "Les mecs fragiles/AVB", file: "audio/lmf1312.2.mp3", duration: "4:22" },
   { name: "A Voix basse/AVB", file: "audio/AvB² 1.1.mp3", duration: "3:48" },
   { name: "Bestiaire/AVB", file: "audio/maladit v4.3.mp3", duration: "4:55" },
@@ -18,7 +19,7 @@ const tracks = [
   { name: "Seum/AVB", file: "audio/Seum v6.2.mp3", duration: "3:56" },
   { name: "Elite/AVB", file: "audio/Elite 25.1.mp3", duration: "4:15" },
   { name: "C'est quoi ça/AVB", file: "audio/AVB - C'est quoi ça - Mix final 30.08 v2.mp3", duration: "4:33" },
-  { name: "ElectroK/AVB", file: "audio/AVB - ElectroK 06.11.mp3", duration: "04:15" },
+
 
 
 ];
