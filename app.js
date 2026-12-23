@@ -13,7 +13,7 @@ const tracks = [
   { name: "Marguerite/AVB", file: "audio/AVB - Marguerite M2112-1 (master).mp3", duration: "6:47" },
   { name: "ElectroK/AVB", file: "audio/electroK 2312-1 (master).mp3", duration: "04:32" },
   { name: "Les mecs fragiles/AVB", file: "audio/LMF 2312-1 (master).mp3", duration: "4:46" },
-  { name: "A Voix basse/AVB", file: "audio/AvB² 1.1.mp3", duration: "3:48" },
+  { name: "A Voix basse/AVB", file: "audio/AvB² refrain coupé.mp3", duration: "3:48" },
   { name: "Bestiaire/AVB", file: "audio/maladit v4.3.mp3", duration: "4:55" },
   { name: "Alice au pays des merveilles/AVB", file: "audio/Alice au pays des merveille v1.1.mp3", duration: "3:49" },
   { name: "Seum/AVB", file: "audio/Seum v6.2.mp3", duration: "3:56" },
