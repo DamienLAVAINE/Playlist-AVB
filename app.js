@@ -3,7 +3,7 @@
    Pour ajouter un morceau : mettre le mp3 dans audio/ et ajouter une ligne ici.
 --------------------------*/
 const tracks = [
-  { name: "Ma Benz/Brigitte", file: "audio/Ma Benz 31.10.mp3", duration: "4:35" },
+  { name: "Ma Benz/Brigitte", file: "audio/Ma Benz 31.10 (master).mp3", duration: "4:35" },
   { name: "Hollywood/The Cranberries", file: "audio/Hollywood 31.10.mp3", duration: "6:16" },
   { name: "No more/AVB", file: "audio/AVB - No more 31.10 (master).mp3", duration: "3:44" },
   { name: "ALED/AVB", file: "audio/AvB - ALED 2012-1 (master).mp3", duration: "4:21" },
